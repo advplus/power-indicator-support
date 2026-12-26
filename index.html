@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Power Indicator — Support</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #ffffff; --fg: #1d1d1f; --muted: #6e6e73; --card: #f5f5f7; --accent: #0071e3; --border: #d2d2d7; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #111214; --fg: #f5f5f7; --muted: #a1a1a6; --card: #1c1d21; --accent: #2997ff; --border: #2c2d33; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; background: var(--bg); color: var(--fg); }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+    h2 { font-size: 1.25rem; margin: 32px 0 10px; }
+    p, li { color: var(--fg); }
+    .lead { color: var(--muted); font-size: 1.05rem; margin-top: 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; margin: 20px 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    nav { display: flex; gap: 18px; margin-bottom: 28px; font-size: 0.95rem; }
+    footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <strong>Support</strong>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple EULA)</a>
+    </nav>
+
+    <h1>Power Indicator for Mac</h1>
+    <p class="lead">Independent macOS menu bar utility exclusively for compatible BLUETTI portable power stations over Bluetooth Low Energy (BLE).</p>
+
+    <div class="card">
+      <strong>Need help?</strong><br>
+      Email support: <a href="mailto:evhen.zakharov@icloud.com">evhen.zakharov@icloud.com</a><br>
+      When writing, please include your macOS version, BLUETTI station model, and a brief description of the issue.
+    </div>
+
+    <h2>Requirements &amp; Compatibility</h2>
+    <ul>
+      <li><strong>macOS:</strong> macOS 14.0 (Sonoma) or newer (Apple Silicon and Intel).</li>
+      <li><strong>Stations:</strong> Designed exclusively for compatible BLUETTI power stations using the unencrypted Bluetooth Low Energy (BLE) protocol.</li>
+      <li>Available telemetry and station controls (AC, DC, ECO, charging mode, light) depend on the specific BLUETTI model and firmware. Models using encrypted Bluetooth protocols or without BLE are not supported.</li>
+    </ul>
+
+    <h2>Troubleshooting</h2>
+    <ul>
+      <li><strong>Station not found:</strong> Ensure Bluetooth is enabled on your Mac, grant Bluetooth permission to Power Indicator in <em>System Settings → Privacy &amp; Security → Bluetooth</em>, and disconnect other apps (such as a phone app) currently holding a BLE connection to the station.</li>
+      <li><strong>Multiple stations:</strong> Choose your station model in <em>Settings → General → BLUETTI</em>.</li>
+      <li><strong>Runtime estimate:</strong> If your station does not report remaining time directly, Power Indicator estimates runtime from battery capacity. You can enter total battery capacity (Wh) manually in Settings if you use expansion batteries.</li>
+      <li><strong>Open at login:</strong> Move the app to <code>/Applications</code> and manage login behavior in Settings or <em>System Settings → General → Login Items</em>.</li>
+    </ul>
+
+    <h2>Subscription &amp; Billing</h2>
+    <p>Power Indicator uses a single annual auto-renewable subscription (<strong>Power Indicator Annual</strong>) with a 3-day free trial for eligible new subscribers. Subscriptions are billed and managed exclusively by Apple. You can cancel or manage your subscription anytime in <a href="https://apps.apple.com/account/subscriptions">Apple Account Subscriptions</a>, or restore an existing purchase from the app's Subscription menu.</p>
+
+    <footer>
+      <p>Power Indicator is an independent third-party macOS utility and is not affiliated with, endorsed by, or sponsored by BLUETTI.</p>
+      <p>&copy; 2026 Yevhen Zakharov &middot; <a href="privacy.html">Privacy Policy</a></p>
+    </footer>
+  </main>
+</body>
+</html>
